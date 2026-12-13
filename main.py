@@ -40,4 +40,4 @@ async def ban(ctx, member: discord.Member, *, reason=None):
     await member.ban(reason=reason)
     await ctx.send(f"🔨 تم حظر {member.mention}")
 
-bot.run(os.environ["MTU4MTc0NDgxNjA1ODc5ODIwMQ.GrQm6u.sIQiOpEadaXvE4m8oihW0z4qbVnOBD9o_L8bdg"])
+bot.run(os.environ["DISCORD_TOKEN"])
